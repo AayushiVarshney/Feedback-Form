@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel = "stylesheet" href = "style.css">
+   
+</head>
+<body>
+    <div>
+    <h1>FEEDBACK FORM</h1>
+    <form action = "/action.php">
+        <label for = "name">Enter your Name : </label>
+        <input type = "text" id = "name" placeholder = "Enter name">
+        <br><br><br>
+        <label for = "rating">What would you rate the event(1-5):</label>
+        <select name = "rating" id = "rating">
+            <option value = "1">1</option>
+            <option value = "2">2</option>
+            <option value = "3">3</option>
+            <option value = "4">4</option>
+            <option value = "5">5</option>
+
+        </select>
+
+        <br><br><br>
+        <label for = "feedback">Feedback : </label>
+        <textarea id = "feedback" name = "feedback" rows = "5" column = "5"></textarea>
+        <br><br><br>
+        <button>Submit</button>
+
+    </form>
+    </div>
+     <script src = "java.js"></script>
+</body>
+</html>

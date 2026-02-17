@@ -1,0 +1,68 @@
+input {
+    border-radius :45px;
+    font-size:25px;
+}
+
+label {
+    font-size:25px;
+}
+
+input:focus{
+    border:2px solid rgb(255, 60, 0);
+    outline  : none;
+    background-color:rgb(254, 167, 133);
+}
+
+select {
+    border-radius:10px;
+    font-size:25px;
+
+}
+select:focus{
+    border:2px solid rgb(255, 60, 0);
+    outline  : none;
+    background-color:rgb(254, 167, 133);
+}
+
+textarea{
+    background-color:beige;
+}
+
+textarea:focus{
+    border:2px solid rgb(255, 60, 0);
+    outline  : none;
+    background-color:rgb(246, 144, 116);
+}
+
+button{
+    border-radius:20px;
+    background-color:bisque;
+    color:blueviolet;
+    font-size:25px;
+    font-weight: 700;
+    transition:0.3s;
+    
+}
+
+h1{
+    text-align:center;
+}
+
+*{
+    padding-left:5px;
+   
+}
+
+div{
+    height : 100vh;
+     background: url(https://marketplace.canva.com/EAD2962NKnQ/2/0/1600w/canva-rainbow-gradient-pink-and-purple-virtual-background-_Tcjok-d9b4.jpg);
+    background-size: cover;
+    padding-top:20px;
+    
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+
